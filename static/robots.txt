@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /auth/
+Disallow: /private/  
+Sitemap: https://tammk.com/sitemap.xml
